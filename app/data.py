@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+import statistics
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -172,8 +173,13 @@ def get_series_groups() -> list[dict]:
     scanning episodes), seasonal/language (first non-null value found
     across episodes - seasonal isn't part of SERIES_OVERRIDES, so it's
     still whatever the episodes happen to agree on), awards (first
-    non-empty episode's awards list, else []). Sorted by series name,
-    case-insensitive (matches get_series_list()).
+    non-empty episode's awards list, else []), typical_duration_seconds
+    (median episode duration, so a series of 45-minute episodes sorts next
+    to other 45-minute titles rather than by its multi-hour total) and
+    first_release_year (earliest episode's source_release_year, i.e. when
+    the series started) - both None if no episode has a value, and both
+    only feed the sort, not the duration/decade filters. Sorted by series
+    name, case-insensitive (matches get_series_list()).
     """
     series_meta = get_series_metadata()
     episodic_names = {name for name, meta in series_meta.items() if meta.get("series_type") == "episodic"}
@@ -187,6 +193,8 @@ def get_series_groups() -> list[dict]:
     for series, episodes in by_series.items():
         episodes = sorted(episodes, key=_episode_sort_key)
         meta = series_meta.get(series, {})
+        durations = [e["duration_seconds"] for e in episodes if e.get("duration_seconds")]
+        years = [e["source_release_year"] for e in episodes if e.get("source_release_year")]
         groups.append({
             "slug": slugify(series),
             "series": series,
@@ -199,6 +207,8 @@ def get_series_groups() -> list[dict]:
             "seasonal": _first_present(episodes, "seasonal"),
             "language": _first_present(episodes, "language"),
             "awards": next((e["awards"] for e in episodes if e.get("awards")), []),
+            "typical_duration_seconds": round(statistics.median(durations)) if durations else None,
+            "first_release_year": min(years) if years else None,
         })
     return sorted(groups, key=lambda g: g["series"].lower())
 

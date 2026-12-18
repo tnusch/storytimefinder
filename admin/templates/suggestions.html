@@ -74,6 +74,8 @@
     together, split into chunks of 25 so each reply stays complete. Paste each chunk into
     Claude.ai, then paste its JSON reply into the import box below. Imported values land in the
     review queue above - nothing is written to overrides.py until you apply each card.
+    Imported items drop out of these chunks right away (even if Claude left a field empty),
+    so the same items aren't processed twice; the remaining chunks re-split on reload.
   </p>
   {% if not metadata_prompts %}
     <p class="empty">Every known item already has all core fields filled in (applied or suggested).</p>

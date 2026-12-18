@@ -1638,11 +1638,13 @@ def _series_consistency_warnings(by_series: dict[str, list[tuple[str, str, dict]
     `by_series` maps a series name to a list of (entry_id, label, fields)
     tuples - `label` is whatever the caller wants shown in a warning (a
     title, an entry id, ...), `fields` is a dict with genre/franchise/
-    seasonal/position_in_series keys. Returns (warning text, entry_ids)
+    position_in_series/variant keys. Returns (warning text, entry_ids)
     pairs (never logs or raises itself) for two likely curation mistakes:
-      - items sharing a series disagreeing on genre/franchise/seasonal -
-        a real series is usually consistent on all three, so a mismatch is
-        more often a typo/forgotten field than a deliberate choice.
+      - items sharing a series disagreeing on genre/franchise - a real
+        series is usually consistent on both, so a mismatch is more often a
+        typo/forgotten field than a deliberate choice. (seasonal is
+        deliberately not checked: single episodes of a series - a Christmas
+        episode, say - legitimately differ.)
       - two main-line items in the same series claiming the same
         position_in_series - almost always a copy-paste mistake. Items with
         a `variant` (a remake deliberately shares its original's position;
@@ -1652,8 +1654,8 @@ def _series_consistency_warnings(by_series: dict[str, list[tuple[str, str, dict]
     (e.g. CLI logging) can ignore the second element; the admin UI uses it
     to link a warning straight to the item card(s) it's about."""
     def hashable(value):
-        # genre is a list[str] (order-insensitive) - franchise/seasonal
-        # stay plain scalar strings and pass through unchanged.
+        # genre is a list[str] (order-insensitive) - franchise stays a
+        # plain scalar string and pass through unchanged.
         return tuple(sorted(value)) if isinstance(value, list) else value
 
     warnings: list[tuple[str, list[str]]] = []
@@ -1661,7 +1663,7 @@ def _series_consistency_warnings(by_series: dict[str, list[tuple[str, str, dict]
         if len(entries) < 2:
             continue
 
-        for field in ("genre", "franchise", "seasonal"):
+        for field in ("genre", "franchise"):
             values = {hashable(fields.get(field)) for _, _, fields in entries if fields.get(field)}
             if len(values) > 1:
                 detail = ", ".join(f"{label!r}={fields.get(field)!r}" for _, label, fields in entries)
@@ -1692,7 +1694,7 @@ def _check_series_consistency(conn: sqlite3.Connection) -> None:
     """
     conn.row_factory = sqlite3.Row
     rows = conn.execute(
-        "SELECT video_id, title, series, position_in_series, genre, franchise, seasonal, variant "
+        "SELECT video_id, title, series, position_in_series, genre, franchise, variant "
         "FROM items WHERE series IS NOT NULL"
     ).fetchall()
 

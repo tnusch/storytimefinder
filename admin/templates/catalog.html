@@ -205,6 +205,11 @@
       </select>
       <button type="submit" name="action" value="set_variant" class="btn btn-secondary">Set variant</button>
     </span>
+    <span class="bulk-group">
+      <input type="number" name="source_release_year" min="1850" max="2100" placeholder="Year" aria-label="Release year" class="bulk-year"
+        title="Leave blank to clear the release year">
+      <button type="submit" name="action" value="set_release_year" class="btn btn-secondary">Set release year</button>
+    </span>
     <button type="button" id="bulk-deselect" class="btn btn-secondary">Deselect</button>
   </form>
 {% endif %}

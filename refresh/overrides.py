@@ -172,8 +172,9 @@ Series consistency checks: every entry sharing the same `series` name
 (across every source, not just one - a series could in principle span more
 than one) is compared against the others for two likely mistakes, warned
 about but never a hard failure:
-  - entries in the same series disagreeing on `genre`/`franchise`/
-    `seasonal` - a real series is usually consistent on all three, so a
+  - entries in the same series disagreeing on `genre`/`franchise` - a
+    real series is usually consistent on both (`seasonal` isn't checked:
+    a single Christmas episode is fine), so a
     mismatch is more often a typo or a forgotten field in one entry than a
     deliberate choice. Fix it by aligning the odd one out, or ignore the
     warning if the disagreement really is intentional (some Disney series
@@ -231,6 +232,22 @@ Example:
 # Series-level metadata (episodic, sequel, or untyped) - see the docstring above for
 # the full field-by-field spec. Keyed by series NAME, not an entry id.
 SERIES_OVERRIDES: dict[str, dict] = {
+    "Spekulatius der Weihnachtsdrache": {
+        "genre": ["family", "fantasy"],
+        "min_age": 6,
+    },
+
+    "Star Wars": {
+        "franchise": "star_wars",
+        "min_age": 8,
+        "genre": ["fantasy"],
+    },
+
+    "WAS IST WAS": {
+        "genre": ["educational"],
+        "min_age": 6,
+    },
+
     "Vom kleinen Waschbären": {
         "genre": ["adventure", "family"],
         "min_age": 3,
@@ -609,6 +626,1028 @@ SERIES_OVERRIDES: dict[str, dict] = {
 }
 
 ITEM_OVERRIDES: dict[str, dict] = {
+    "OLAK5uy_ntp3KO-9c_0KyWrC-H0xXRLcvgxJKcoJA": {
+        "description": "Als ein Kind in der Klasse ausgelacht wird, hilft ein unsichtbares Wesen den Kindern, wieder zusammenzuhalten.",
+        "series": "Das kleine WIR",
+        "source_release_year": 2018,
+    },
+
+    "OLAK5uy_njbbCgFGW4qqTyQlc0pRe5eHxTeJTDtVQ": {
+        "description": "Entgegen der Warnung des Vaters schleicht sich ein neugieriges Fabelwesen nachts in den Wald, um eine gefürchtete Maus zu suchen.",
+        "genre": ["fairy_tale", "fantasy"],
+        "min_age": 4,
+        "source_release_year": 2004,
+    },
+
+    "OLAK5uy_niXJVU_27y6SOp_8YJDh5x_6wbU5M4Xds": {
+        "description": "Mitglieder einer Mädchenbande müssen sich jeweils eigenen, sehr unterschiedlichen persönlichen Sorgen stellen.",
+        "series": "Die Wilden Hühner",
+        "position_in_series": 6,
+        "source_release_year": 2009,
+    },
+
+    "OLAK5uy_nZnPFfNDmD54fQUd48jye_aDlX5FstqV4": {
+        "description": "Nach einer verheerenden Niederlage müssen überlebende Superhelden einen Weg finden, die Hälfte allen Lebens zu retten.",
+        "genre": ["adventure", "fantasy"],
+        "franchise": "marvel",
+        "min_age": 10,
+        "source_release_year": 2019,
+    },
+
+    "OLAK5uy_lfRX0Vr2L26Y6CjWWAbQX43_fVSinLjK0": {
+        "description": "Ein außer Kontrolle geratenes Schutzprogramm zwingt ein Team von Superhelden zum Kampf gegen eine neue Bedrohung.",
+        "genre": ["adventure", "fantasy"],
+        "franchise": "marvel",
+        "min_age": 10,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_lUbao8iYYYYZv4Go8PhDtVXYWJrN-hjxI": {
+        "description": "Ein übermächtiger Schurke sammelt mystische Steine, um die Hälfte allen Lebens im Universum auszulöschen.",
+        "genre": ["adventure", "fantasy"],
+        "franchise": "marvel",
+        "min_age": 10,
+        "source_release_year": 2018,
+    },
+
+    "OLAK5uy_l7D8BNKWBvsEdycjShDRDlmlF0hTDtqCk": {
+        "description": "Eine außerirdische Invasion zwingt eine Gruppe unterschiedlicher Superhelden dazu, erstmals als Team zusammenzuarbeiten.",
+        "genre": ["adventure", "fantasy"],
+        "franchise": "marvel",
+        "min_age": 10,
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_kvBAJOjR2lYP9MUMWJpouPzoOoCHAH3Mc": {
+        "description": "Als ein neuer Besitzer die Weihnachtsbäckerei übernehmen will, fordern zwei Geschwister ihn zu einem Backwettbewerb heraus.",
+        "series": "Spekulatius der Weihnachtsdrache",
+        "position_in_series": 4,
+        "source_release_year": 2023,
+        "seasonal": "christmas",
+    },
+
+    "OLAK5uy_ktcHz0LYY3cp3FwFwdx2cpBYAr0wa9w2s": {
+        "description": "Eine Mädchenbande erlebt erste Verliebtheit und private Herausforderungen, die ihre Freundschaft auf die Probe stellen.",
+        "series": "Die Wilden Hühner",
+        "position_in_series": 5,
+        "source_release_year": 2007,
+    },
+
+    "OLAK5uy_kSNhKCFtjNc59pvGHWwE5h_nNB7mgtOgI": {
+        "description": "Als das Weihnachtsfest in Gefahr gerät, hilft ein zauberhafter Drache zwei Geschwistern, es doch noch zu retten.",
+        "series": "Spekulatius der Weihnachtsdrache",
+        "position_in_series": 2,
+        "source_release_year": 2022,
+        "seasonal": "christmas",
+    },
+
+    "OLAK5uy_k1zyOII6kW3dITMbMSsJT6Hj9hWwWMrNU": {
+        "description": "Zwei Geschwister reisen zu einer geheimnisvollen Insel und freunden sich dort mit einem zauberhaften Drachen an.",
+        "series": "Spekulatius der Weihnachtsdrache",
+        "position_in_series": 1,
+        "source_release_year": 2022,
+        "seasonal": "christmas",
+    },
+
+    "OLAK5uy_n8c8bMNDi7NaCJcPOb_0SmA-t4-GJII8M": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel nimmt kindgerecht mitten hinein ins brodelnde Innere der Erde und ihre Feuerberge.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_mJrrsDO0sE4VePZOeaxJ4Vb-QzQkd9nGU": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht Tiere vor, die unter Wasser leben und sich dort fortbewegen.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_kkXn6S9DaqglwGehdURrNEBoD0KFCo-aQ": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Fahrzeuge auf Straße und Schiene funktionieren.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_mQAxxE0wnopN7U6gb-kLHsLQIJKpvL3Wo": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel hilft kleinen Kindern, eigene Gefühle wie Wut und Freude zu verstehen.",
+        "position_in_series": 1,
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_n8qPeORZOy4SJV61iX-KgB5ENU3qBBWQE": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht die Faszination eines Mannschaftsspiels und rasanter Motorsport-Rennen.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_mQjXXWB4Hf5SCAvZzwcbhblyQRzYL-qF0": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie der menschliche Körper funktioniert und wächst.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_nOhy8cSoJbXLU-aN2ihCv8vbWkQG9ngc4": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel nimmt kleine Kinder mit zur Feuerwehr und zeigt, wie ein Einsatz abläuft.",
+        "position_in_series": 12,
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_lt8iZnCAw6Ka4IgnodjjjvxJI0s-kSM2o": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht durchsichtige, schwebende Meeresbewohner und ihre Tricks vor.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_n7SFdNzHyXrBb7ls_IGPvKgHcTXcmdx68": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel stellt kindgerecht Ponys und Pferde vor und was sie brauchen.",
+        "position_in_series": 7,
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_mMWcNJ966P9yfNygRN8KkOLQLT-RnHqq4": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht Landschaften, Städte und Besonderheiten des eigenen Landes vor.",
+        "source_release_year": 2026,
+    },
+
+    "OLAK5uy_l5yP1f2O17mZqsCv1q9PGS0H8nzfXVSUQ": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel erklärt kleinen Kindern kindgerecht, was nachts passiert, während sie schlafen.",
+        "position_in_series": 3,
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_kjk3VfGsU7GUV7fZkKiIwOZ1oAhMyjfRA": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht lautlose Flieger und ihre besonderen Sinne bei Nacht vor.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_njNe7roybbNzTRkkAhr8TLmglTrzc6OAg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel begleitet ein kleines Kind beim aufregenden ersten Schritt in den Kindergarten.",
+        "position_in_series": 4,
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_kSi1YxVtE5_GK0aP1_UU6Avox7P3RVW3k": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel erklärt kleinen Kindern kindgerecht, was beim Baden und Zähneputzen passiert.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_mAeVrE2pAYb4ZSaYxjsV1QX9aTWNmxfCU": {
+        "series": "WAS IST WAS",
+        "description": "Ein Vorlesehörspiel stellt kleinen Kindern kindgerecht verschiedene Dinosaurier vor.",
+        "position_in_series": 5,
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_llg_y6o0BdVAVLHl5GuWa3Fwt1yJ0YiY8": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel nimmt kindgerecht mit in den Alltag einer mächtigen antiken Großstadt.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_lOMzhb4ef6x4txVLgc_VfTFpxoANFQlqg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie der rote Planet erforscht wird und was ihn besonders macht.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_k3VVWVJlX6JcUM4y2R1Ve0MybDa9yzaCs": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, woraus Himmelskörper bestehen und wie sie durchs All rasen.",
+        "position_in_series": 58,
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_lpapJ3YYmWMLV4cFpH3VTkPSBxQ5z4skg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Länder eines Kontinents zusammenarbeiten.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_lrhZ4PeOjuEk9-BVm6l7Hvgclfsmof7Ac": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie ein Vulkan entsteht und was bei einem Ausbruch passiert.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_mqPiCIzbGZYGN7prtwIFVWF-NO6zoKOfk": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht den Aufbau unseres Planeten und seiner Kontinente.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_nujIwcAsQYGOLEQ9nUqQhikXKVV3x3Jnk": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel nimmt kindgerecht mit auf eine Reise zum Erdbegleiter im Weltall.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_noZ9bYansL0iq760mpJFsdkE0L0x62EpA": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Einsatzkräfte Brände löschen und Menschen retten.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_l761N_VFvpEpLEuhhEC2TLMFQpITQiJXg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Ordnungshüter arbeiten und für Sicherheit sorgen.",
+        "position_in_series": 8,
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_l8-1xAosSODGpBBsANUkksD8syF-CAIdA": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie bunte Unterwasserlandschaften entstehen und wimmeln von Leben.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_lNhabvTu1kFNKZJEGkj_2yN9N2O_qmruw": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht faszinierende Meeresjäger vor und zeigt, warum sie bedroht sind.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_kvKaHVJpaVN48ZZp4bFB0A9oLCi3h3Rlk": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht unser Sonnensystem und wie Menschen ins All reisen.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_n_B2-gD_Jh8ql694g5oOJjr_bHLgRim28": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie monumentale Grabbauten vergangener Hochkulturen entstanden.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_m8QSu044AnXUdToFEoJnfLH1fgWR7saxg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel entführt kindgerecht in die faszinierende Welt des alten Nillandes und seiner Bauwerke.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_ktHJGOTPyZa55N3XusIz_Je3FYQpLc3IE": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, warum manche Tierarten für immer verschwunden sind.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_nt8Kou7ugB7E2H9YCkWIrIeOoq8ZeRYkQ": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel entführt kindgerecht in die Welt urzeitlicher Riesenechsen.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_kk2hzLwZqUoeu8H7YmyaJ28wfIdgcu-Xw": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Schienenfahrzeuge funktionieren und sich entwickelt haben.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_kRfNjbU22eVPQWBCCuzOLVd7X2UPVBzAM": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht den Klimawandel und wie jeder die Natur schützen kann.",
+        "position_in_series": 36,
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_lsnhTWubkg_2Z3gf-hpNyYGmXwwI3Krqc": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht von spannenden Tauchgängen und dem Leben unter der Wasseroberfläche.",
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_kcOyEU_5oHpRvlFof76ADB6SZk3HlU0Kw": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie verlorene Schätze unter Wasser gefunden und gehoben werden.",
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_mt2ANm5Wd2J35Bb3VjXYJB16kzxoj9NI0": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht die Regeln und die Begeisterung rund um ein beliebtes Mannschaftsspiel.",
+        "position_in_series": 12,
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_lQT4a2Ug4C9KrSUC1Qm_D8vTQzn64-4jI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Fahrzeuge funktionieren und wie Motoren Kraft erzeugen.",
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_k5KHNmFiifs-jRCl5cl6YZH5eeoYN8Ysk": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht das Verhalten und die Geschichte eleganter Vierbeiner vor.",
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_kPO5q4lBdfaiUlh9a87GN3qrAa9e6toTY": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht das Leben auf dem Hof und das Verhalten treuer Vierbeiner.",
+        "position_in_series": 15,
+        "source_release_year": 2019,
+    },
+
+    "OLAK5uy_nGL6-W6sEKH1uQtZWWkSCnEUoct_XtArM": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel führt kindgerecht durch die Entstehung des Lebens und die Reise eines berühmten Naturforschers.",
+        "position_in_series": 65,
+        "source_release_year": 2018,
+    },
+
+    "OLAK5uy_lHJlmTfyjLjUG0EvH78UKRJksRpNag3MQ": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht vom Überleben eines Volkes im ewigen Eis der Arktis.",
+        "position_in_series": 64,
+        "source_release_year": 2018,
+    },
+
+    "OLAK5uy_n4Kj8k6k_T1fVd5B_J2eMNX8p3pqd_wpY": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, was Menschen weltweit essen und wie sich Ernährung wandelt.",
+        "source_release_year": 2017,
+    },
+
+    "OLAK5uy_nMb13Q83b-ZJBGYZ-TWPVMrnCGVrIjoEM": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erkundet kindgerecht einen riesigen Regenwald und ein hohes Gebirge Südamerikas.",
+        "position_in_series": 63,
+        "source_release_year": 2017,
+    },
+
+    "OLAK5uy_lVWOzsuW3vrmxUFjn_GxD-102BiF78h7Y": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht Theorien zur Entstehung des Lebens vor und fragt nach außerirdischem Leben.",
+        "position_in_series": 60,
+        "source_release_year": 2017,
+    },
+
+    "OLAK5uy_meJLCdseQ3wPwZHARj3loOytarNmQCXaI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel zeigt kindgerecht erstaunliche Fähigkeiten von Tieren und raffinierte Überlebenstricks von Pflanzen.",
+        "position_in_series": 61,
+        "source_release_year": 2017,
+    },
+
+    "OLAK5uy_lwuXx6ZsBAab-9BwEB_M5I7tcnvkmpEzI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel zeigt kindgerecht das fleißige Leben kleiner Insektenstaaten in der Natur.",
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_m2s-YWJJ1jDqk8NM4lqfH8RiEoEqOiB6M": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht vor, wie Städte von morgen aussehen und wie Hochhäuser gebaut werden.",
+        "position_in_series": 55,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_n1QeBmRiueuFnAMNHGHQUOnoTd7nK-Vjc": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht vom Untergang eines berühmten Schiffs und seiner späteren Erkundung.",
+        "position_in_series": 57,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_nCuB_VuHSARwIz0azSXceQwc8fBMTVL94": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht das Verhalten von Stubentigern und großen Raubkatzen.",
+        "position_in_series": 53,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_nVGO2vOV2eYF8wIqaBS-2W8BaoGCT55nE": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht von der Geschichte des Fliegens und Rettungseinsätzen aus der Luft.",
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lBia4aExyg1E-eI7V75QRFWUrYAwmTzSo": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht das Leben in unberührten Wäldern und im Boden darunter.",
+        "position_in_series": 54,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lUlMBuqprl3hEDZp2DQkBfv8xfBgtv4cw": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht kluge Meeresjäger und das Leben in kalten Gewässern vor.",
+        "position_in_series": 50,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_l2twXv4IqirnBq65f0dgyQFkU2N2bZcQI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel nimmt kindgerecht die Methoden von Geheimagenten und Ermittlern unter die Lupe.",
+        "position_in_series": 51,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_mUBfpPGaa5d-O-VRJjzvH-zQz3H_ptpwk": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel entführt kindgerecht zu rätselhaften Hochkulturen des alten Amerikas.",
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_m4u8XWlNkpEhcAaGryZCiK3NRWW6Z-jRY": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie wertvolle Bodenschätze und funkelnde Kristalle entstehen.",
+        "position_in_series": 45,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lXdNqKRsyt-kcQ4t3HqFnhMx49r_Xb0NI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Geld funktioniert und was Wirtschaft im Alltag bedeutet.",
+        "position_in_series": 44,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_mtS3A_vAa8JB8Yh7izVbpAaac-wAiHXU8": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Klänge entstehen und wie Instrumente Musik erzeugen.",
+        "position_in_series": 43,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_mJybx8TILr73caI6DJ_oPy_ABJCk6RQVk": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie schwere Baufahrzeuge und einfache Maschinen funktionieren.",
+        "position_in_series": 46,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_n5uLO1FBVfGYPtOaQ5rX57oAMhdDrL-1A": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht von seefahrenden Nordmännern und großen Wanderungen der Völker.",
+        "position_in_series": 35,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_kL_xT-uSkWVaLbDC-IDuZgKn_McX9FZe4": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel zeigt kindgerecht das emsige Leben kleiner Krabbler und ihrer Staaten.",
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lhz334gE6A1hGfYTaBESEkwSMoLEvLe7w": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht kluge Primaten und sanfte Dickhäuter vor.",
+        "position_in_series": 33,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_nUWGtVD3OmuN_wI4Jyiem1uihC-wo-9xg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel vergleicht kindgerecht das Leben zahmer Haustiere mit dem wilder Tierarten.",
+        "position_in_series": 39,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_morHLvhjk1f3q-Ie0NW6Xau69qfGTDO9Y": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht verschiedene Weltreligionen und eine wichtige heilige Schrift vor.",
+        "position_in_series": 32,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lOPvHZlACjU7RVwJXOTbGMs9l7RUzgJVU": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Bewegung und gesunde Ernährung den Körper stärken.",
+        "position_in_series": 38,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_mTy35BH-0lLxNEllVrXJnOG7RUXnyI8SI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht von untergegangenen Städten und berühmten antiken Bauwerken.",
+        "position_in_series": 23,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_nuj5m1B2xs-KqtSLssmsC0wa_uMj4lYIo": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht von sportlichen Wettkämpfen und dem Alltag einer antiken Hochkultur.",
+        "position_in_series": 26,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lXiuGRMLZGT2u5ZThvM6UjSzu5B2vyoOI": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel nimmt kindgerecht Magie, Hexen und rätselhafte Naturphänomene unter die Lupe.",
+        "position_in_series": 30,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_njXO6iSKaTWoAXiAwVRc3ucmGrr6Ynbl0": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel vergleicht kindgerecht das Leben im feuchten Dschungel mit dem Überleben in extremer Trockenheit.",
+        "position_in_series": 24,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_keWaxeTXhhvRaKmGY8d6fFGmua5YKK2qE": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie unser Stern strahlt und woher Energie kommt.",
+        "position_in_series": 22,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_nb4JcEUQh81eBpOdwiFtB37qMfwkf3RwY": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht die Vielfalt der Fische und die Geheimnisse der Weltmeere.",
+        "position_in_series": 31,
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_lulkpKVZNB9EW84DKHgz8Fw9JX7TOdSb4": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht große Meeressäuger vor und erkundet die rätselhafte Tiefsee.",
+        "position_in_series": 13,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_kyr1E0qJMaJdvXa4cd1ebI7XJiZIoZOkA": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht vom Kampf in der Arena und vom Leben germanischer Stämme.",
+        "position_in_series": 21,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_nC7w5R6LPz-jitdbwyEYWqAvflKHyqb6o": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel verbindet kindgerecht eine abenteuerliche Schatzsuche mit Wissen über ein altes fernöstliches Reich.",
+        "position_in_series": 16,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_lnthdpZ2LqU7oHHZgpQMg5DCJMBRgn6yA": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erkundet kindgerecht das Leben kräftiger Waldbewohner und cleverer Rudeljäger.",
+        "position_in_series": 20,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_leewZ_ilB965bmQX4Y_OrWjRA4ddQs49I": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel berichtet kindgerecht von kühnen Entdeckungsreisen und dem Leben in eisigen Polarregionen.",
+        "position_in_series": 17,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_nFwP-GEplHUCJjSDpsXJMNhQLe7H1EdFo": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie der menschliche Körper und das Gehirn zusammenarbeiten.",
+        "position_in_series": 11,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_k4hmdhXwqv_BL4Kuueg1m10bKrOdH8Wew": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel vergleicht kindgerecht das Leben im europäischen Mittelalter mit dem fernöstlicher Kriegeradliger.",
+        "position_in_series": 18,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_nWUi0fx5zvCOZudKL5c13YjapLUBBxXeQ": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Wetter entsteht und warum sich die Jahreszeiten wandeln.",
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_kSKlA2ucHM8J6_j1q8N1_3aDeV-4FAnTg": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht von Seeräubern vergangener Zeiten und wie große Schiffe funktionieren.",
+        "position_in_series": 9,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_mBXJwaZhlWaKsNrFPw3mScAHmGTkIeI68": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht vom Alltag gepanzerter Kämpfer und ihren wehrhaften Festungen.",
+        "position_in_series": 4,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_lpVpbincOuacIBvulnAViTE3j08cl7x7E": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie denkende Maschinen funktionieren und was Supercomputer leisten.",
+        "position_in_series": 7,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_mC9X1lMxtJ_SL3btX7jOfwCY61ZCK2pDs": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie einstige Herrscher bestattet wurden und wie ihre Körper erhalten blieben.",
+        "position_in_series": 10,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_mXebDVJ7zuR3S5-dSLiFOLezZ3yxAkcgQ": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht das Leben watschelnder Kälteexperten und anderer Zootiere.",
+        "position_in_series": 28,
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_kWxrGYsZFIJL8tkpGvLhBKfl45sRD92JU": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel führt kindgerecht durch dunkle Höhlen und hinauf zu hohen Bergen.",
+        "position_in_series": 49,
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_nDDVJ4AJh5CAfIfG97iSxIzDOtuRQq6X0": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel zeigt kindgerecht erstaunliche Sinne von Tieren und ihre weiten Wanderungen.",
+        "position_in_series": 42,
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_llmOfc4r_WFNN2uJm3hGIM0HfJ3eYye4k": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel stellt kindgerecht kriechende und fliegende Tiere und ihre besonderen Fähigkeiten vor.",
+        "position_in_series": 48,
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_mFG25IOU0oX1kuv2KMftgEpkr9G7U_S2o": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel zeigt kindgerecht clevere Erfindungen und wie sich Technik die Natur zum Vorbild nimmt.",
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_nXh1DL1Uz5XARsddFeBWA3MlZxDrX6kyw": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, was Sterne sind und wie Menschen die Zeit messen.",
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_lm5F_6uU_r4wDJEkS2NDVgvB_czNkGdus": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erzählt kindgerecht vom Leben früher Menschen in einer eisigen Urzeit.",
+        "position_in_series": 25,
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_l_AG_Ul5aEPaRMRBMUfxfgfon2tfpy0o4": {
+        "series": "WAS IST WAS",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie Wind, Stürme und Wasser die Erde formen.",
+        "position_in_series": 27,
+        "source_release_year": 2012,
+    },
+
+    "OLAK5uy_m67r3an1JHxGwh6MnB2KC22hN6nE_NYRQ": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel stellt kindgerecht kluge Erfinder und die Entstehung von Musik und Klang vor.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_kaPwd24UuwuU7-QhjZjdTFYsko_keRj-8": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, warum Sauberkeit wichtig ist und wie sich Tiere selbst pflegen.",
+        "source_release_year": 2025,
+    },
+
+    "OLAK5uy_n_uqSYkS25PoSq8XHcKcD7LL9EQ9E2k6o": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel lädt kindgerecht zum Basteln und Werkeln mit einfachen Materialien ein.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_k_p-a-6Jj_tuwDtBcrZ6toi6AMLgyvXw8": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel vergleicht kindgerecht, wie sich Tiere im Nassen und auf festem Boden bewegen.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_mNpfBMg-HcAlF5sQ_s5hYhXgr7RLOZH-Q": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel zeigt kindgerecht, wie der menschliche Körper von innen und außen aufgebaut ist.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_me61mnI-CWVR1YI9s9cp23rhB43bLpBl4": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, warum unser Planet rund ist und wie er sich bewegt.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_lc3MsV1ueSFh1aAJXU0tDFbtr139sAkrE": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel erklärt kindgerecht, wie das Weltall entstand und was es heute noch enthält.",
+        "source_release_year": 2024,
+    },
+
+    "OLAK5uy_lfcIe1MHvAinHCCrbuzNKe-FNgaFPaSnA": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel begleitet kindgerecht die Ernte und Gartenarbeit in der kälteren Jahreszeit.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_n4HGp1MXtF4OOupHFbHQB3T_mNIJk8caw": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel begleitet kindgerecht das Wachsen und Blühen im Garten während der warmen Jahreszeit.",
+        "source_release_year": 2023,
+    },
+
+    "OLAK5uy_n2BqmJKGJ7KpNZb7pxJCJZHTnZ40k0uIQ": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel lädt kindgerecht zu einfachen Experimenten und kleinen Erfindungen ein.",
+        "source_release_year": 2022,
+    },
+
+    "OLAK5uy_kvCyeJ22W4npgpNhSJ-PCd5pVOHXrO9d8": {
+        "series": "Pettersson und Findus",
+        "description": "Eine Adventskalender-Geschichte begleitet kindgerecht die Tage bis zum Fest mit kleinen Erzählungen.",
+        "seasonal": "christmas",
+        "source_release_year": 2019,
+    },
+
+    "OLAK5uy_mcYzeIVt2mPBfw4MF49RWNw46JWSEn_BI": {
+        "series": "Pettersson und Findus",
+        "description": "An einem besonders langen Sommertag erleben ein älterer Mann und sein Kater ein kleines Abenteuer.",
+        "position_in_series": 16,
+        "source_release_year": 2000,
+        "seasonal": "summer",
+    },
+
+    "OLAK5uy_lm3vWPyWwd-B0VdZ_to52gGIjTIHDsvS4": {
+        "series": "Pettersson und Findus",
+        "description": "Ein cleverer Kater erfindet ein Hilfsmittel, damit sein bester Freund nichts Wichtiges mehr vergisst.",
+        "position_in_series": 15,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_nCOIZbs7TdTUN-i9iSe8mIRF5rbtkSomY": {
+        "series": "Pettersson und Findus",
+        "description": "Der Besuch eines Hundes bringt ordentlich Trubel in den ruhigen Alltag eines Katers und seines Freundes.",
+        "position_in_series": 13,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_l0nGc4WnI65V-OEWGTDJ7LdEeez_udFXg": {
+        "series": "Pettersson und Findus",
+        "description": "Als alle außer einem Kater einen Namenstag feiern dürfen, wird kurzerhand ein eigener Ehrentag für ihn erfunden.",
+        "position_in_series": 14,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_nSk2NGO-JYMH8hXAcn8nOfsDZQQRtf0n0": {
+        "series": "Pettersson und Findus",
+        "description": "Ein lästiger Floh bringt eine Henne auf dem Hof ordentlich zum Jucken, bis ein Mittel dagegen gefunden wird.",
+        "position_in_series": 11,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_k63NbeK9r7PcAqoY53yCqOAkWlLNnOZ9c": {
+        "series": "Pettersson und Findus",
+        "description": "Ein kleiner Wettstreit unter einem Kirschbaum entwickelt sich zu einem urkomischen Duell.",
+        "position_in_series": 12,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_l0BVQIqmRPXPY-3syjmqjmxNhxpZpMmQM": {
+        "series": "Pettersson und Findus",
+        "description": "Seine Freunde planen heimlich eine Überraschung für einen älteren Mann, die beinahe schiefgeht.",
+        "position_in_series": 9,
+        "source_release_year": 2000,
+        "seasonal": "birthday",
+    },
+
+    "OLAK5uy_mmskd9G3JShBKwGAqkBwm33uVdtXU6lZw": {
+        "series": "Pettersson und Findus",
+        "description": "Ein kleiner Kater wünscht sich unbedingt ein eigenes Fahrrad und tüftelt an einer passenden Lösung.",
+        "position_in_series": 10,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_nISedtgxE4nTKz3eUkmBZfo3XgknWedGk": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel stellt kindgerecht heimische Tiere in freier Natur und ihren Lebensräumen vor.",
+        "source_release_year": 2020,
+    },
+
+    "OLAK5uy_kjkRDLhv4U8xGNX2D4sVujO8vibkAgM54": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Erklärhörspiel erkundet kindgerecht Pflanzen, Tiere und Jahreszeiten in Feld und Garten.",
+        "source_release_year": 2019,
+    },
+
+    "OLAK5uy_k3teOJ7oAaMObwecMGMCNvJcjxgy6BgMo": {
+        "series": "Pettersson und Findus",
+        "description": "Zum Geburtstag eines Katers soll heimlich ein Pfannkuchenkuchen gebacken werden, was zu allerlei Schwierigkeiten führt.",
+        "position_in_series": 1,
+        "source_release_year": 1984,
+        "seasonal": "birthday",
+    },
+
+    "OLAK5uy_kyN27_HbFsljbc9jdJV8pDr5FZU-OlRIs": {
+        "series": "Pettersson und Findus",
+        "description": "Ein listiger Fuchs treibt auf einem Hof sein Unwesen, bis ein cleverer Streich mit Feuerwerk ihm das Fürchten lehrt.",
+        "position_in_series": 2,
+        "source_release_year": 1986,
+    },
+
+    "OLAK5uy_mdOVFtHvefn8GDFL7Fue6UfakKLfBhJKA": {
+        "series": "Pettersson und Findus",
+        "description": "Als Chaos im Gemüsegarten ausbricht, müssen ein älterer Mann und sein Kater das Durcheinander wieder in Ordnung bringen.",
+        "position_in_series": 3,
+        "source_release_year": 1990,
+    },
+
+    "OLAK5uy_lRt6UDaA0uMS-tKR0_2I_we3KzZAHYHZc": {
+        "series": "Pettersson und Findus",
+        "description": "Eine vermeintliche Elchjagd sorgt für turbulente Verwicklungen auf dem Hof eines älteren Mannes.",
+        "position_in_series": 4,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_mXgOzi5aLJu7xOvVtV02qo7xZ-o1fcdC4": {
+        "series": "Pettersson und Findus",
+        "description": "Ein findiger Kater baut eine ausgeklügelte Maschine, um den Weihnachtsmann persönlich herbeizurufen.",
+        "position_in_series": 7,
+        "source_release_year": 1994,
+        "seasonal": "christmas",
+    },
+
+    "OLAK5uy_m2duNkSqbQmubTDAXdBz8IAAwJjq_Vofc": {
+        "series": "Pettersson und Findus",
+        "description": "Die Geschichte, wie ein kleiner Kater einst auf einem einsamen Hof eine neue Familie fand.",
+        "position_in_series": 5,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_lWUizOSsrrB93vP7vvQMxy9m4RskN0Uu8": {
+        "series": "Pettersson und Findus",
+        "description": "Eine abenteuerliche Schatzsuche auf dem Hof sorgt für Aufregung und ein unerwartetes Ergebnis.",
+        "position_in_series": 6,
+        "source_release_year": 2000,
+    },
+
+    "OLAK5uy_nTfHmLt1w5_yTfkDyoWyRPwhFiYwoqu-s": {
+        "series": "Pettersson und Findus",
+        "description": "Die selbstgebaute Weihnachtsmann-Maschine sorgt für Chaos, bis am Ende doch noch echte Festtagsstimmung aufkommt.",
+        "position_in_series": 8,
+        "source_release_year": 1994,
+        "seasonal": "christmas",
+    },
+
+    "OLAK5uy_kJPIxNNYOT4Z38g3hjBn8E0essczMP2o4": {
+        "series": "Pettersson und Findus",
+        "description": "Als der Wunschzettel an den Weihnachtsmann verschwindet, baut ein Erfinder eine Maschine, um Weihnachten zu retten.",
+        "source_release_year": 2005,
+        "seasonal": "christmas",
+    },
+
+    "OLAK5uy_kUhYL_T5BMgVoHVmHmja6ak1ZbN-Hwkvc": {
+        "series": "Pettersson und Findus",
+        "description": "A birthday cake is secretly baked for a cat, leading to all sorts of mishaps on a small farm.",
+        "position_in_series": 1,
+        "source_release_year": 1984,
+        "seasonal": "birthday",
+        "variant": "spin_off",
+    },
+
+    "OLAK5uy_nZQ-_Gjz0-SwtwLI-o4lzF9DiVzD6mda4": {
+        "series": "Pettersson und Findus",
+        "description": "Eine winterliche Geschichte erzählt kindgerecht von Schneeballwürfen und fröhlichen Spielen im Schnee.",
+        "seasonal": "winter",
+        "source_release_year": 2006,
+    },
+
+    "OLAK5uy_n5dQnXb3Xdl7WAn811JOCRUhVYj8lnxPg": {
+        "series": "Pettersson und Findus",
+        "description": "Eine fröhliche Liedersammlung begleitet kindgerecht den Alltag auf einem kleinen Hof mit Musik.",
+        "source_release_year": 2001,
+    },
+
+    "OLAK5uy_mqyiTPiIukiZApn5PmExjHI5HTZhXCL_8": {
+        "series": "Pettersson und Findus",
+        "description": "Ein Streit um Tischarbeiten, ein Zeltausflug und der Besuch eines Königs bringen auf einem kleinen Hof allerlei Durcheinander.",
+        "source_release_year": 2002,
+    },
+
+    "OLAK5uy_n_CY3mrUYAZqaOZjYI6Y_IVNwdmwIt7nw": {
+        "series": "Pettersson und Findus",
+        "description": "Ein missglückter Schwimmausflug, ein folgenreicher Sternenwunsch und ein Gedächtnisverlust sorgen für Durcheinander.",
+        "source_release_year": 2009,
+    },
+
+    "OLAK5uy_l1-ndiPKOlbw6kjLzHvVT-f9enHPahkS8": {
+        "series": "Star Wars",
+        "description": "Im letzten Kapitel eines großen Konflikts stellt sich eine junge Kriegerin ihrer Herkunft und einer alten Bedrohung.",
+        "source_release_year": 2019,
+    },
+
+    "OLAK5uy_mVlOQuMVoJeJFif4rrHQ0r2N8THwoGwWo": {
+        "series": "Star Wars",
+        "description": "Eine gewagte Rettungsmission mündet in eine letzte große Schlacht und die Versöhnung mit einem gefallenen Vater.",
+        "source_release_year": 1983,
+    },
+
+    "OLAK5uy_nRBn0lg18ym7R9B9N6Fb13RRRTYJv5kak": {
+        "series": "Star Wars",
+        "description": "Zwei Ritter einer alten Ordnung beschützen eine junge Königin und entdecken dabei ein außergewöhnlich talentiertes Kind.",
+        "source_release_year": 1999,
+    },
+
+    "OLAK5uy_lYUbHgeVFg94Q1Tev8hSvtDJw1-JkghTk": {
+        "series": "Star Wars",
+        "description": "Nach einer Niederlage flieht ein junger Held, um bei einem weisen Meister das Kämpfen mit einer geheimnisvollen Macht zu erlernen.",
+        "source_release_year": 1980,
+    },
+
+    "OLAK5uy_kUpa7-M-HtP3sgwLqJ4r47MB8-V257xeQ": {
+        "series": "Star Wars",
+        "description": "Ein junger Farmjunge schließt sich einem Widerstand an, um eine Prinzessin zu retten und eine gewaltige Waffe zu zerstören.",
+        "source_release_year": 1977,
+    },
+
+    "OLAK5uy_kJVKas3Fbv_wYtJkP5YfujCNVAO3KyiaQ": {
+        "series": "Star Wars",
+        "description": "Eine Verschwörung und ein geheimes Klonheer drohen, einen galaxieweiten Krieg auszulösen.",
+        "source_release_year": 2002,
+    },
+
+    "OLAK5uy_nQ5vO_XQXF8IYsdDmw5zC7iy0NUZ3PSfo": {
+        "series": "Star Wars",
+        "description": "Inmitten eines galaxieweiten Krieges vollzieht ein talentierter Krieger einen folgenschweren Wandel hin zur dunklen Seite.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_nUcgkh9KIyyI6P8Xt7pqp6XZ1rWrBFvw8": {
+        "series": "Star Wars",
+        "description": "Ein junger Schmuggler erlebt gefährliche Abenteuer und schmiedet im Weltraum ungewöhnliche Allianzen.",
+        "source_release_year": 2018,
+    },
+
+    "OLAK5uy_kUvkDKxBTRkPdX_nDea1xL0oCReGNqbHk": {
+        "series": "Star Wars",
+        "description": "Eine junge Kriegerin sucht eine zurückgezogene Legende auf, während eine Streitmacht einem übermächtigen Feind entkommen will.",
+        "source_release_year": 2017,
+    },
+
+    "OLAK5uy_nKeC3TNHiNna3RicJHZ-6COecCqnx43j4": {
+        "series": "Star Wars",
+        "description": "Jahrzehnte nach dem Sieg über ein finsteres Imperium erhebt sich eine neue Bedrohung für die Galaxis.",
+        "source_release_year": 2015,
+    },
+
+    "OLAK5uy_m10I1nhjjLzd6zA_DLE60ek_p3SJlXqN4": {
+        "series": "Star Wars",
+        "description": "Eine Gruppe von Rebellenspionen riskiert alles, um die Baupläne einer gefürchteten Superwaffe zu stehlen.",
+        "source_release_year": 2016,
+    },
+
+    "OLAK5uy_nhV73Pzgp4DjYB2pNf5sqSBwt3jQe3cVs": {
+        "series": "Star Wars",
+        "description": "Ein entscheidender Kampf auf einem fernen Dschungelplaneten markiert das Ende eines galaktischen Konflikts.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_n-CJoWq3IkQ_R40m1DmgcQxLL7laaTUJk": {
+        "series": "Star Wars",
+        "description": "Auf einem fernen Planeten braut sich politischer Aufruhr zusammen, während ein mächtiger Krieger seinen Auftrag erfüllt.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_kIYoIbY_lMbSrQikyPQRs6XsGMwI176yY": {
+        "series": "Star Wars",
+        "description": "Nach einem verheerenden Umsturz versuchen letzte Widerstandskämpfer, der neuen Schreckensherrschaft zu entkommen.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_nioNISKNfPgK5OKYhElcmGnQBNqvHQ77Q": {
+        "series": "Star Wars",
+        "description": "Nach dem Ende eines großen Krieges beginnt ein mächtiger Krieger eine düstere Verwandlung im Dienst eines neuen Imperiums.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_lQ3MihvIZ3CEwsrrDV_00PEKwEfZfi1xs": {
+        "series": "Star Wars",
+        "description": "Ein gewaltiger Angriff auf die Hauptstadt der Galaxis markiert den Höhepunkt eines lang vorbereiteten Plans.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_lO2yIHJDSpjo0AbgK4KCbuTovy2b5sgnU": {
+        "series": "Star Wars",
+        "description": "Die Suche nach einem rätselhaften dunklen Strippenzieher führt tief in ein galaxieweites Komplott.",
+        "source_release_year": 2005,
+    },
+
+    "OLAK5uy_n4IRG3zhQnDKwBov5cjVXE-57bqmbaTX0": {
+        "series": "Star Wars",
+        "description": "Zwei Ritter einer alten Ordnung verfolgen die Spur eines flüchtigen Verschwörers, der ein gefährliches Geheimnis hütet.",
+        "source_release_year": 2005,
+    },
+
     "OLAK5uy_nq01DAF8UIqd0DwFcoxsaDpg4h8PtPTrE": {
         "description": "Ein kleiner Waldbewohner trainiert für einen Sprungwettbewerb und hilft trotz eigener Enttäuschung einem Freund.",
         "series": "Vom kleinen Waschbären",

@@ -35,7 +35,6 @@ SHOWN_TILES: dict[str, list[str]] = {
         "Pettersson und Findus",
         "Pippi Langstrumpf",
         "Sofia die Erste",
-        "Woozle Goozle",
     ],
 }
 

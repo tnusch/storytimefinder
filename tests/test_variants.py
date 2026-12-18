@@ -71,3 +71,23 @@ def test_series_rows_ignore_variants_for_position_problems():
     }
     row = file_ops.build_series_rows(overrides, {"S": {"series_type": "sequel"}}, {})[0]
     assert row["duplicate_positions"] == [] and row["unpositioned"] == 0 and row["gaps"] == []
+
+
+def test_series_group_sort_values_use_median_duration_and_first_year(monkeypatch):
+    episodes = [dict(_item(i, f"Folge {i}", i, year), series="Bibi", duration_seconds=dur)
+                for i, year, dur in [(1, 1981, 2400), (2, 1975, 2700), (3, None, 9000)]]
+    catalog = {"items": episodes, "series": {"Bibi": {"series_type": "episodic", "genre": []}}}
+    monkeypatch.setattr(data, "_catalog_cache", catalog)
+    group = data.get_series_groups()[0]
+    assert group["typical_duration_seconds"] == 2700 and group["first_release_year"] == 1975
+    html = create_app().test_client().get("/?lang=de").get_data(as_text=True)
+    assert 'data-duration-seconds="2700"' in html and 'data-release-year="1975"' in html
+
+
+def test_series_consistency_ignores_seasonal_differences():
+    overrides = {
+        "a": {"series": "Bibi", "seasonal": "christmas"},
+        "b": {"series": "Bibi", "seasonal": None},
+        "c": {"series": "Bibi", "seasonal": "summer"},
+    }
+    assert refresh.check_overrides_series_consistency(overrides) == []

@@ -86,8 +86,8 @@
   data-seasonal="{{ group.seasonal or '' }}"
   data-awards="{{ 'true' if group.awards else '' }}"
   data-item-count="{{ group.episode_count }}"
-  data-duration-seconds="0"
-  data-release-year="0"
+  data-duration-seconds="{{ group.typical_duration_seconds or 0 }}"
+  data-release-year="{{ group.first_release_year or 0 }}"
   {#- genre/franchise/age_tag are now single, curated series-level
      values (overrides.py's SERIES_OVERRIDES), so they're safe to filter
      on directly, unlike before this existed when they were guessed from
@@ -97,14 +97,12 @@
      episode, so there's no single correct value to filter by; this card
      only ever matches each of those two filter groups' "Alle" option,
      same "no catch-all value" rule this app already uses for unset
-     min_age. data-duration-seconds/data-release-year are set to a flat
-     "0" (rather than omitted) only because they feed numeric SORT
-     comparators (Number(x) - Number(y)), where a missing attribute
-     produces NaN and scrambles sort order unpredictably - "0" is a safe,
-     defined, if not deeply meaningful, sentinel: series cards cluster at
-     one end when sorting by duration/release year, acceptable since
-     those sorts are inherently less meaningful for a multi-episode
-     collection anyway. -#}
+     min_age. data-duration-seconds/data-release-year only feed the numeric
+     SORT comparators: the median episode duration and the earliest
+     episode's release year (get_series_groups()), so a series sorts next
+     to titles of a similar episode length / start year. They fall back
+     to "0" (not omitted) when no episode has a value, because a missing
+     attribute gives NaN in Number(x) - Number(y) and scrambles the sort. -#}
 >
   <a class="card-thumb" href="{{ url_for('main.series_detail', slug=group.slug) }}">
     {% if group.thumbnail_url %}

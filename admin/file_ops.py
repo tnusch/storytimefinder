@@ -303,7 +303,11 @@ def get_metadata_prompt_candidates(
     a batch Claude.ai pass would actually help with. Same series-level
     exemption for genre/min_age as check_missing_fields(). Items without a
     known title (neither a pending suggestion nor staged/synced data) are
-    skipped - there's nothing meaningful to ask Claude about. Sorted by
+    skipped - there's nothing meaningful to ask Claude about, and so are
+    items whose pending suggestion came from an imported reply
+    (`metadata_imported_at`, see import_metadata_suggestions()) - they're
+    waiting for review, and re-listing them invites processing the same
+    items twice. Sorted by
     series then title, so a series' episodes stay together in the prompt."""
     refresh = _reload("refresh")
     core_fields, series_fields = refresh.CORE_OVERRIDE_FIELDS, refresh.SERIES_RESOLVED_FIELDS
@@ -311,6 +315,8 @@ def get_metadata_prompt_candidates(
     for entry_id in set(suggestions) | set(overrides) | set(item_info):
         override = overrides.get(entry_id, {})
         suggestion = suggestions.get(entry_id, {})
+        if suggestion.get("metadata_imported_at"):
+            continue  # already answered by an imported prompt reply, awaiting review
         info = item_info.get(entry_id, {})
         title = suggestion.get("title") or info.get("title")
         if not title:
@@ -372,6 +378,8 @@ def import_metadata_suggestions(raw_text: str) -> dict[str, list[str]]:
     in the title (e.g. "Abenteuer") trip it too.
     Non-empty imported values replace that item's pending suggestion field
     by field; an empty/invalid imported value never wipes an existing one.
+    Every imported entry gets a `metadata_imported_at` timestamp, which
+    drops it from the metadata prompt chunks until its card is reviewed.
 
     Raises ValueError if no JSON object can be found at all. Otherwise
     returns lists: "imported", "unknown" (no such item known to the admin
@@ -412,6 +420,11 @@ def import_metadata_suggestions(raw_text: str) -> dict[str, list[str]]:
         merged = {key: existing.get(key) for key in refresh.EMPTY_SUGGESTIONS}
         merged.update({key: value for key, value in fields.items() if value not in (None, [])})
         refresh.record_suggestion(suggestions, entry_id, title, merged, force=True)
+        # Marks the entry as already answered by a metadata prompt, so
+        # get_metadata_prompt_candidates() stops listing it - even when
+        # Claude left a core field empty - until the card is applied or
+        # dismissed (which removes the whole suggestion entry).
+        suggestions[entry_id]["metadata_imported_at"] = datetime.now(timezone.utc).isoformat()
         report["imported"].append(entry_id)
 
     if report["imported"]:

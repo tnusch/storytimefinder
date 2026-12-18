@@ -36,6 +36,1238 @@ treat it as a starting skeleton for curation, not a finished catalog.
 SOURCES = [
     {
         "type": "album",
+        "youtube_id": "OLAK5uy_n8c8bMNDi7NaCJcPOb_0SmA-t4-GJII8M",
+        "label": "Was ist Was - Vulkane - Vorsicht, heiß!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mJrrsDO0sE4VePZOeaxJ4Vb-QzQkd9nGU",
+        "label": "Was ist Was - Tiere im Wasser",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kkXn6S9DaqglwGehdURrNEBoD0KFCo-aQ",
+        "label": "Was ist Was - Faszination Autos / Eisenbahn",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mQAxxE0wnopN7U6gb-kLHsLQIJKpvL3Wo",
+        "label": "Was ist Was Meine Welt - So wütend, so froh - Meine Gefühle",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n8qPeORZOy4SJV61iX-KgB5ENU3qBBWQE",
+        "label": "Was ist Was - Fußball / Formel 1",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mQjXXWB4Hf5SCAvZzwcbhblyQRzYL-qF0",
+        "label": "Was ist Was - Dein Körper - Voller Leben!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nOhy8cSoJbXLU-aN2ihCv8vbWkQG9ngc4",
+        "label": "Was ist Was Meine Welt - Tatütata, die Feuerwehr!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lt8iZnCAw6Ka4IgnodjjjvxJI0s-kSM2o",
+        "label": "Was ist Was - Quallen - Glibberig schön!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n7SFdNzHyXrBb7ls_IGPvKgHcTXcmdx68",
+        "label": "Was ist Was Meine Welt - Ich mag Ponys!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mMWcNJ966P9yfNygRN8KkOLQLT-RnHqq4",
+        "label": "Was ist Was - Entdecke Deutschland",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l5yP1f2O17mZqsCv1q9PGS0H8nzfXVSUQ",
+        "label": "Was ist Was Meine Welt - Was passiert in der Nacht?",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kjk3VfGsU7GUV7fZkKiIwOZ1oAhMyjfRA",
+        "label": "Was ist Was - Eulen - Jäger der Nacht",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_njNe7roybbNzTRkkAhr8TLmglTrzc6OAg",
+        "label": "Was ist Was Meine Welt - Ich freu mich auf den Kindergarten!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kSi1YxVtE5_GK0aP1_UU6Avox7P3RVW3k",
+        "label": "Was ist Was Meine Welt - Was passiert im Badezimmer?",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mAeVrE2pAYb4ZSaYxjsV1QX9aTWNmxfCU",
+        "label": "Was ist Was Meine Welt - Wow! Dinos!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_llg_y6o0BdVAVLHl5GuWa3Fwt1yJ0YiY8",
+        "label": "Was ist Was - Was war los im alten Rom?",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lOMzhb4ef6x4txVLgc_VfTFpxoANFQlqg",
+        "label": "Was ist Was - Erforsche den Mars",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k3VVWVJlX6JcUM4y2R1Ve0MybDa9yzaCs",
+        "label": "Was ist Was - Kometen und Asteroiden",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lpapJ3YYmWMLV4cFpH3VTkPSBxQ5z4skg",
+        "label": "Was ist Was - Europa - Gemeinsam stark",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lrhZ4PeOjuEk9-BVm6l7Hvgclfsmof7Ac",
+        "label": "Was ist Was - Vulkane",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mqPiCIzbGZYGN7prtwIFVWF-NO6zoKOfk",
+        "label": "Was ist Was - Entdecke die Erde",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nujIwcAsQYGOLEQ9nUqQhikXKVV3x3Jnk",
+        "label": "Was ist Was - Komm mit zum Mond",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_noZ9bYansL0iq760mpJFsdkE0L0x62EpA",
+        "label": "Was ist Was - Feuerwehr - Wasser marsch!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l761N_VFvpEpLEuhhEC2TLMFQpITQiJXg",
+        "label": "Was ist Was - Polizei",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l8-1xAosSODGpBBsANUkksD8syF-CAIdA",
+        "label": "Was ist Was - Korallenriffe",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lNhabvTu1kFNKZJEGkj_2yN9N2O_qmruw",
+        "label": "Was ist Was - Haie - Bedrohte Jäger",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kvKaHVJpaVN48ZZp4bFB0A9oLCi3h3Rlk",
+        "label": "Was ist Was - Planeten und Raumfahrt",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n_B2-gD_Jh8ql694g5oOJjr_bHLgRim28",
+        "label": "Was ist Was - Pyramiden",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_m8QSu044AnXUdToFEoJnfLH1fgWR7saxg",
+        "label": "Was ist Was - Reise ins alte Ägypten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_ktHJGOTPyZa55N3XusIz_Je3FYQpLc3IE",
+        "label": "Was ist Was - Ausgestorbene Tiere",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nt8Kou7ugB7E2H9YCkWIrIeOoq8ZeRYkQ",
+        "label": "Was ist Was - Im Reich der Dinosaurier",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kk2hzLwZqUoeu8H7YmyaJ28wfIdgcu-Xw",
+        "label": "Was ist Was - Erlebnis Eisenbahn",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kRfNjbU22eVPQWBCCuzOLVd7X2UPVBzAM",
+        "label": "Was ist Was - Klima / Natur schützen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lsnhTWubkg_2Z3gf-hpNyYGmXwwI3Krqc",
+        "label": "Was ist Was - Abenteuer Tauchen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kcOyEU_5oHpRvlFof76ADB6SZk3HlU0Kw",
+        "label": "Was ist Was - Versunkene Schätze entdecken",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mt2ANm5Wd2J35Bb3VjXYJB16kzxoj9NI0",
+        "label": "Was ist Was - Fußball - 1, 2, 3 ... Tor!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lQT4a2Ug4C9KrSUC1Qm_D8vTQzn64-4jI",
+        "label": "Was ist Was - Abenteuer Autos",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k5KHNmFiifs-jRCl5cl6YZH5eeoYN8Ysk",
+        "label": "Was ist Was - Die Welt der Pferde",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kPO5q4lBdfaiUlh9a87GN3qrAa9e6toTY",
+        "label": "Was ist Was - Bauernhof / Hunde",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nGL6-W6sEKH1uQtZWWkSCnEUoct_XtArM",
+        "label": "Was ist Was - Wunder Evolution / Darwins Weltreise",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lHJlmTfyjLjUG0EvH78UKRJksRpNag3MQ",
+        "label": "Was ist Was - Inuit - Jäger im Eis / Abenteuer Arktis",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n4Kj8k6k_T1fVd5B_J2eMNX8p3pqd_wpY",
+        "label": "Was ist Was - Essen der Zukunft / Was die Welt isst",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nMb13Q83b-ZJBGYZ-TWPVMrnCGVrIjoEM",
+        "label": "Was ist Was - Welt des Amazonas / Abenteuer Anden",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lVWOzsuW3vrmxUFjn_GxD-102BiF78h7Y",
+        "label": "Was ist Was - Ursprung des Lebens / Sind wir allein im All?",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_meJLCdseQ3wPwZHARj3loOytarNmQCXaI",
+        "label": "Was ist Was - Superschlaue Tiere / Tricks der Pflanzen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lwuXx6ZsBAab-9BwEB_M5I7tcnvkmpEzI",
+        "label": "Was ist Was - Bienen und Natur / Welt der Ameisen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_m2s-YWJJ1jDqk8NM4lqfH8RiEoEqOiB6M",
+        "label": "Was ist Was - Städte der Zukunft / Wolkenkratzer",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n1QeBmRiueuFnAMNHGHQUOnoTd7nK-Vjc",
+        "label": "Was ist Was - Die Reise der Titanic / Expedition Tauchboot",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nCuB_VuHSARwIz0azSXceQwc8fBMTVL94",
+        "label": "Was ist Was - Katzen verstehen / Im Reich der Löwen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nVGO2vOV2eYF8wIqaBS-2W8BaoGCT55nE",
+        "label": "Was ist Was - Der Traum vom Fliegen / Helikopter im Einsatz",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lBia4aExyg1E-eI7V75QRFWUrYAwmTzSo",
+        "label": "Was ist Was - Wilde Wälder / Lebendiger Boden",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lUlMBuqprl3hEDZp2DQkBfv8xfBgtv4cw",
+        "label": "Was ist Was - Orcas / Polarmeere",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l2twXv4IqirnBq65f0dgyQFkU2N2bZcQI",
+        "label": "Was ist Was - Spione & Agenten / Kriminalistik",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mUBfpPGaa5d-O-VRJjzvH-zQz3H_ptpwk",
+        "label": "Was ist Was - Maya & Azteken / Inka",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_m4u8XWlNkpEhcAaGryZCiK3NRWW6Z-jRY",
+        "label": "Was ist Was - Schätze der Erde / Kristalle",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lXdNqKRsyt-kcQ4t3HqFnhMx49r_Xb0NI",
+        "label": "Was ist Was - Wirtschaft / Geld",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mtS3A_vAa8JB8Yh7izVbpAaac-wAiHXU8",
+        "label": "Was ist Was - Musikinstrumente / Die Welt der Töne",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mJybx8TILr73caI6DJ_oPy_ABJCk6RQVk",
+        "label": "Was ist Was - Bagger & Traktoren / Mechanik",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n5uLO1FBVfGYPtOaQ5rX57oAMhdDrL-1A",
+        "label": "Was ist Was - Die Wikinger / Völkerwanderung",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kL_xT-uSkWVaLbDC-IDuZgKn_McX9FZe4",
+        "label": "Was ist Was - Insekten / Bienen und Ameisen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lhz334gE6A1hGfYTaBESEkwSMoLEvLe7w",
+        "label": "Was ist Was - Menschenaffen / Elefanten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nUWGtVD3OmuN_wI4Jyiem1uihC-wo-9xg",
+        "label": "Was ist Was - Heimtiere / Wilde Tiere",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_morHLvhjk1f3q-Ie0NW6Xau69qfGTDO9Y",
+        "label": "Was ist Was - Weltreligionen / Die Bibel",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lOPvHZlACjU7RVwJXOTbGMs9l7RUzgJVU",
+        "label": "Was ist Was - Fit durch Sport / Ernährung",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mTy35BH-0lLxNEllVrXJnOG7RUXnyI8SI",
+        "label": "Was ist Was - Versunkene Städte / Sieben Weltwunder",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nuj5m1B2xs-KqtSLssmsC0wa_uMj4lYIo",
+        "label": "Was ist Was - Die Olympischen Spiele / Die alten Griechen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lXiuGRMLZGT2u5ZThvM6UjSzu5B2vyoOI",
+        "label": "Was ist Was - Zauberer & Hexen / Phänomene",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_njXO6iSKaTWoAXiAwVRc3ucmGrr6Ynbl0",
+        "label": "Was ist Was - Regenwald / Leben in der Wüste",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_keWaxeTXhhvRaKmGY8d6fFGmua5YKK2qE",
+        "label": "Was ist Was - Die Sonne / Energie",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nb4JcEUQh81eBpOdwiFtB37qMfwkf3RwY",
+        "label": "Was ist Was - Welt der Fische / Wunder der Ozeane",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lulkpKVZNB9EW84DKHgz8Fw9JX7TOdSb4",
+        "label": "Was ist Was - Wale & Delfine / Geheimnis Tiefsee",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kyr1E0qJMaJdvXa4cd1ebI7XJiZIoZOkA",
+        "label": "Was ist Was - Gladiatoren / Germanen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nC7w5R6LPz-jitdbwyEYWqAvflKHyqb6o",
+        "label": "Was ist Was - Schatzsuche / Das alte China",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lnthdpZ2LqU7oHHZgpQMg5DCJMBRgn6yA",
+        "label": "Was ist Was - Im Reich der Bären / Wölfen auf der Spur",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_leewZ_ilB965bmQX4Y_OrWjRA4ddQs49I",
+        "label": "Was ist Was - Große Entdecker / Polargebiete",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nFwP-GEplHUCJjSDpsXJMNhQLe7H1EdFo",
+        "label": "Was ist Was - Unser Körper / Das Gehirn",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k4hmdhXwqv_BL4Kuueg1m10bKrOdH8Wew",
+        "label": "Was ist Was - Mittelalter / Samurai",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nWUi0fx5zvCOZudKL5c13YjapLUBBxXeQ",
+        "label": "Was ist Was - Das Wetter / Die Jahreszeiten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kSKlA2ucHM8J6_j1q8N1_3aDeV-4FAnTg",
+        "label": "Was ist Was - Welt der Piraten / Schiffe",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mBXJwaZhlWaKsNrFPw3mScAHmGTkIeI68",
+        "label": "Was ist Was - Leben der Ritter / Mächtige Burgen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lpVpbincOuacIBvulnAViTE3j08cl7x7E",
+        "label": "Was ist Was - Roboter & Androiden / Supercomputer",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mC9X1lMxtJ_SL3btX7jOfwCY61ZCK2pDs",
+        "label": "Was ist Was - Rätselhafte Mumien / Glanz der Pharaonen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mXebDVJ7zuR3S5-dSLiFOLezZ3yxAkcgQ",
+        "label": "Was ist Was - Pinguine / Tiere im Zoo",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kWxrGYsZFIJL8tkpGvLhBKfl45sRD92JU",
+        "label": "Was ist Was - Abenteuer Höhlen / Faszination Berge",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nDDVJ4AJh5CAfIfG97iSxIzDOtuRQq6X0",
+        "label": "Was ist Was - Fantastische Tiersinne / Tierwanderungen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_llmOfc4r_WFNN2uJm3hGIM0HfJ3eYye4k",
+        "label": "Was ist Was - Schlangen & Echsen / Vögel",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mFG25IOU0oX1kuv2KMftgEpkr9G7U_S2o",
+        "label": "Was ist Was - Erfindungen / Bionik",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nXh1DL1Uz5XARsddFeBWA3MlZxDrX6kyw",
+        "label": "Was ist Was - Die Sterne / Die Zeit",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lm5F_6uU_r4wDJEkS2NDVgvB_czNkGdus",
+        "label": "Was ist Was - Der Urmensch / Eiszeiten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l_AG_Ul5aEPaRMRBMUfxfgfon2tfpy0o4",
+        "label": "Was ist Was - Naturgewalten / Luft und Wasser",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_m67r3an1JHxGwh6MnB2KC22hN6nE_NYRQ",
+        "label": "Pettersson und Findus - Kluge Köpfe und schöne Klänge",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kaPwd24UuwuU7-QhjZjdTFYsko_keRj-8",
+        "label": "Pettersson und Findus - Schmutz und Katzenwäsche",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n_uqSYkS25PoSq8XHcKcD7LL9EQ9E2k6o",
+        "label": "Pettersson und Findus - Findus kunterbunte Werkstatt",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k_p-a-6Jj_tuwDtBcrZ6toi6AMLgyvXw8",
+        "label": "Pettersson und Findus - Tiere im Wasser und an Land",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mNpfBMg-HcAlF5sQ_s5hYhXgr7RLOZH-Q",
+        "label": "Pettersson und Findus - Der Mensch von innen und außen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_me61mnI-CWVR1YI9s9cp23rhB43bLpBl4",
+        "label": "Pettersson und Findus - Eine Kugel namens Erde",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lc3MsV1ueSFh1aAJXU0tDFbtr139sAkrE",
+        "label": "Pettersson und Findus - Der Urknall und das Weltall",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lfcIe1MHvAinHCCrbuzNKe-FNgaFPaSnA",
+        "label": "Pettersson und Findus - Mein Gartenjahr (Herbst & Winter)",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n4HGp1MXtF4OOupHFbHQB3T_mNIJk8caw",
+        "label": "Pettersson und Findus - Mein Gartenjahr (Frühling & Sommer)",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n2BqmJKGJ7KpNZb7pxJCJZHTnZ40k0uIQ",
+        "label": "Pettersson und Findus - Meine ersten Experimente und Erfindungen",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kvCyeJ22W4npgpNhSJ-PCd5pVOHXrO9d8",
+        "label": "Pettersson und Findus - Mein Adventskalender-Hörspiel",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mcYzeIVt2mPBfw4MF49RWNw46JWSEn_BI",
+        "label": "Pettersson und Findus - Der allerlängste Tag des Jahres",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lm3vWPyWwd-B0VdZ_to52gGIjTIHDsvS4",
+        "label": "Pettersson und Findus - Das Denk-Dran-Taschentuch",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nCOIZbs7TdTUN-i9iSe8mIRF5rbtkSomY",
+        "label": "Pettersson und Findus - Bei Katze und Hund geht es oft rund",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l0nGc4WnI65V-OEWGTDJ7LdEeez_udFXg",
+        "label": "Pettersson und Findus - Namenstag für alle",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nSk2NGO-JYMH8hXAcn8nOfsDZQQRtf0n0",
+        "label": "Pettersson und Findus - Fia und der Hühnerfloh",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k63NbeK9r7PcAqoY53yCqOAkWlLNnOZ9c",
+        "label": "Pettersson und Findus - Duell unterm Kirschbaum",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l0BVQIqmRPXPY-3syjmqjmxNhxpZpMmQM",
+        "label": "Pettersson und Findus - Überraschung für Pettersson",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mmskd9G3JShBKwGAqkBwm33uVdtXU6lZw",
+        "label": "Pettersson und Findus - Findus und das eigene Fahrrad",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nISedtgxE4nTKz3eUkmBZfo3XgknWedGk",
+        "label": "Pettersson und Findus - Tiere entdecken in Wald und Wiese",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kjkRDLhv4U8xGNX2D4sVujO8vibkAgM54",
+        "label": "Pettersson und Findus - In der Natur mit Pettersson und Findus",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k3teOJ7oAaMObwecMGMCNvJcjxgy6BgMo",
+        "label": "Pettersson und Findus - Eine Geburtstagstorte für die Katze + zwei weitere Geschichten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kyN27_HbFsljbc9jdJV8pDr5FZU-OlRIs",
+        "label": "Pettersson und Findus - Ein Feuerwerk für den Fuchs + zwei weitere Geschichten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mdOVFtHvefn8GDFL7Fue6UfakKLfBhJKA",
+        "label": "Pettersson und Findus - Aufruhr im Gemüsebeet + zwei weitere Geschichten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lRt6UDaA0uMS-tKR0_2I_we3KzZAHYHZc",
+        "label": "Pettersson und Findus - Die Elchjagd + zwei weitere Geschichten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mXgOzi5aLJu7xOvVtV02qo7xZ-o1fcdC4",
+        "label": "Pettersson und Findus - Der Weihnachtsmann kommt - Teil 1",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_m2duNkSqbQmubTDAXdBz8IAAwJjq_Vofc",
+        "label": "Pettersson und Findus - Wie Findus zu Pettersson kam + zwei weitere Geschichten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lWUizOSsrrB93vP7vvQMxy9m4RskN0Uu8",
+        "label": "Pettersson und Findus - Schatzsuche + zwei weitere Geschichten",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nTfHmLt1w5_yTfkDyoWyRPwhFiYwoqu-s",
+        "label": "Pettersson und Findus - Der Weihnachtsmann kommt - Teil 2",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kJPIxNNYOT4Z38g3hjBn8E0essczMP2o4",
+        "label": "Pettersson und Findus - Morgen, Findus, wird's was geben!",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kUhYL_T5BMgVoHVmHmja6ak1ZbN-Hwkvc",
+        "label": "Pettersson und Findus - English Edition #1",
+        "language": "en",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nZQ-_Gjz0-SwtwLI-o4lzF9DiVzD6mda4",
+        "label": "Pettersson und Findus - Schneeballschlacht und Winterspaß",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n5dQnXb3Xdl7WAn811JOCRUhVYj8lnxPg",
+        "label": "Pettersson und Findus - Unsere Lieder",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mqyiTPiIukiZApn5PmExjHI5HTZhXCL_8",
+        "label": "Pettersson und Findus - Neues von Pettersson und Findus",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n_CY3mrUYAZqaOZjYI6Y_IVNwdmwIt7nw",
+        "label": "Pettersson und Findus - Kuddelmuddel bei Pettersson und Findus",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nZnPFfNDmD54fQUd48jye_aDlX5FstqV4",
+        "label": "Avengers: Endgame",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lUbao8iYYYYZv4Go8PhDtVXYWJrN-hjxI",
+        "label": "Avengers: Infinity War",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lfRX0Vr2L26Y6CjWWAbQX43_fVSinLjK0",
+        "label": "Avengers: Age of Ultron",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l7D8BNKWBvsEdycjShDRDlmlF0hTDtqCk",
+        "label": "Die Avengers",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_l1-ndiPKOlbw6kjLzHvVT-f9enHPahkS8",
+        "label": "Star Wars - Der Aufstieg Skywalkers",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_mVlOQuMVoJeJFif4rrHQ0r2N8THwoGwWo",
+        "label": "Star Wars - Die Rückkehr der Jedi-Ritter",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nRBn0lg18ym7R9B9N6Fb13RRRTYJv5kak",
+        "label": "Star Wars - Die Dunkle Bedrohung",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lYUbHgeVFg94Q1Tev8hSvtDJw1-JkghTk",
+        "label": "Star Wars - Das Imperium schlägt zurück",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kUpa7-M-HtP3sgwLqJ4r47MB8-V257xeQ",
+        "label": "Star Wars - Eine neue Hoffnung",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kJVKas3Fbv_wYtJkP5YfujCNVAO3KyiaQ",
+        "label": "Star Wars - Angriff der Klonkrieger",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nQ5vO_XQXF8IYsdDmw5zC7iy0NUZ3PSfo",
+        "label": "Star Wars - Die Rache der Sith",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nUcgkh9KIyyI6P8Xt7pqp6XZ1rWrBFvw8",
+        "label": "Star Wars - Solo: A Star Wars Story",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kUvkDKxBTRkPdX_nDea1xL0oCReGNqbHk",
+        "label": "Star Wars - Die Letzten Jedi",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nKeC3TNHiNna3RicJHZ-6COecCqnx43j4",
+        "label": "Star Wars - Das Erwachen der Macht",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_m10I1nhjjLzd6zA_DLE60ek_p3SJlXqN4",
+        "label": "Star Wars - Rogue One: A Star Wars Story",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nhV73Pzgp4DjYB2pNf5sqSBwt3jQe3cVs",
+        "label": "Dark Lord - Teil 4: Der Untergang von Kashyyyk",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n-CJoWq3IkQ_R40m1DmgcQxLL7laaTUJk",
+        "label": "Dark Lord - Teil 3: Aufruhr auf Alderaan",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kIYoIbY_lMbSrQikyPQRs6XsGMwI176yY",
+        "label": "Dark Lord - Teil 2: Auf der Flucht vor dem Imperium",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_nioNISKNfPgK5OKYhElcmGnQBNqvHQ77Q",
+        "label": "Dark Lord - Teil 1: Die letzten Stunden der Klon-Kriege",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lQ3MihvIZ3CEwsrrDV_00PEKwEfZfi1xs",
+        "label": "Labyrinth des Bösen - Teil 3: Angriff auf Coruscant",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_lO2yIHJDSpjo0AbgK4KCbuTovy2b5sgnU",
+        "label": "Labyrinth des Bösen - Teil 2: Darth Sidious auf der Spur",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_n4IRG3zhQnDKwBov5cjVXE-57bqmbaTX0",
+        "label": "Labyrinth des Bösen - Teil 1: Gunrays Geheimnis",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_njbbCgFGW4qqTyQlc0pRe5eHxTeJTDtVQ",
+        "label": "Das Grüffelokind",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_ntp3KO-9c_0KyWrC-H0xXRLcvgxJKcoJA",
+        "label": "Das kleine WIR in der Schule",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_ktcHz0LYY3cp3FwFwdx2cpBYAr0wa9w2s",
+        "label": "Die Wilden Hühner und die Liebe",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_niXJVU_27y6SOp_8YJDh5x_6wbU5M4Xds",
+        "label": "Die Wilden Hühner und das Leben",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kSNhKCFtjNc59pvGHWwE5h_nNB7mgtOgI",
+        "label": "Spekulatius, der Weihnachtsdrache rettet das Fest",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_kvBAJOjR2lYP9MUMWJpouPzoOoCHAH3Mc",
+        "label": "Spekulatius der Weihnachtsdrache und das Lebkuchenwunder",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
+        "youtube_id": "OLAK5uy_k1zyOII6kW3dITMbMSsJT6Hj9hWwWMrNU",
+        "label": "Spekulatius der Weihnachtsdrache - Spekulatius, Band 1",
+        "language": "de",
+        "active": True,
+    },
+
+    {
+        "type": "album",
         "youtube_id": "OLAK5uy_nKlD7cYYo8KyInjqQBpomB2CN4dUCSMdQ",
         "label": "Woozle Goozle - Der woozelige Schrank",
         "language": "de",

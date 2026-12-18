@@ -99,6 +99,16 @@ def test_import_validates_merges_and_reports(scratch_suggestions):
     assert "nope" not in saved
 
 
+def test_imported_entries_drop_out_of_the_prompt_chunks(scratch_suggestions):
+    # vid1's reply leaves genre empty, so it's still missing a core field -
+    # but it was answered already and waits for review, so it's not re-listed.
+    file_ops.import_metadata_suggestions('{"vid1": {"description": "Ein Abenteuer.", "min_age": 4}}')
+    saved = json.loads(scratch_suggestions.read_text(encoding="utf-8"))
+    assert saved["vid1"]["metadata_imported_at"]
+    candidates = file_ops.get_metadata_prompt_candidates(saved, {}, file_ops.get_item_info(), {})
+    assert [c[0] for c in candidates] == ["vid2"]
+
+
 def test_import_rejects_text_without_json(scratch_suggestions):
     with pytest.raises(ValueError):
         file_ops.import_metadata_suggestions("Sorry, I couldn't find anything.")

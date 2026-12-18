@@ -441,7 +441,9 @@ def catalog():
     )
 
 
-CATALOG_BULK_ACTIONS = ("set_series", "clear_series", "number_positions", "set_seasonal", "set_variant")
+CATALOG_BULK_ACTIONS = (
+    "set_series", "clear_series", "number_positions", "set_seasonal", "set_variant", "set_release_year",
+)
 
 
 @bp.route("/catalog/bulk", methods=["POST"])
@@ -504,6 +506,25 @@ def catalog_bulk():
                 file_ops.remove_override_fields(entry_id, ("variant",))
         what = f"Marked as {value!r}" if value else "Moved back to the main line"
         flash(f"{what}: {len(entry_ids)} item(s).", "success")
+    elif action == "set_release_year":
+        raw = request.form.get("source_release_year", "").strip()
+        year = None
+        if raw:
+            try:
+                year = int(raw)
+            except ValueError:
+                year = 0
+            # Same plausibility range refresh.py's _validate_suggested_fields() uses.
+            if not 1850 <= year <= 2100:
+                flash(f"{raw!r} isn't a plausible release year (1850-2100).", "error")
+                return redirect(url_for("admin.catalog"))
+        for entry_id in entry_ids:
+            if year:
+                file_ops.apply_override(entry_id, {"source_release_year": year})
+            else:
+                file_ops.remove_override_fields(entry_id, ("source_release_year",))
+        what = f"Set release year to {year}" if year else "Cleared release year"
+        flash(f"{what} on {len(entry_ids)} item(s).", "success")
     return redirect(url_for("admin.catalog"))
 
 
